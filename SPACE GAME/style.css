@@ -1,0 +1,43 @@
+body {
+  background: radial-gradient(#1a1a1a, #000);
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+#game {
+  position: relative;
+  width: 800px;
+  height: 400px;
+  margin: 20px auto;
+  background: url('https://upload.wikimedia.org/wikipedia/commons/e/e1/Apollo_17_Lunar_Surface.jpg') center/cover;
+  border: 2px solid #fff;
+  overflow: hidden;
+}
+
+#player, #ossicen {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 50%;
+}
+
+#player {
+  bottom: 10px;
+  left: 50px;
+}
+
+#ossicen {
+  bottom: 10px;
+  left: 150px;
+  background: gray;
+}
+
+.resource {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: lime;
+  border-radius: 50%;
+}
